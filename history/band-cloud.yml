@@ -1,7 +1,7 @@
 url: $SITE_BAND_CLOUD
-status: up
-code: 200
-responseTime: 482
-lastUpdated: 2026-12-21T08:43:56.807Z
+status: down
+code: 530
+responseTime: 113
+lastUpdated: 2026-12-21T18:49:51.005Z
 startTime: 2026-11-26T20:25:23.593Z
 generator: Upptime <https://github.com/upptime/upptime>
