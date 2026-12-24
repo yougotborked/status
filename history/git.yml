@@ -1,7 +1,7 @@
 url: $SITE_GIT
-status: down
-code: 530
-responseTime: 57
-lastUpdated: 2026-12-24T15:44:04.560Z
+status: up
+code: 200
+responseTime: 227
+lastUpdated: 2026-12-24T18:36:37.221Z
 startTime: 2026-11-26T20:24:35.252Z
 generator: Upptime <https://github.com/upptime/upptime>
