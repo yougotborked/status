@@ -1,7 +1,7 @@
 url: $SITE_MEDIA
-status: up
-code: 200
-responseTime: 113
-lastUpdated: 2026-12-24T11:19:23.904Z
+status: down
+code: 530
+responseTime: 51
+lastUpdated: 2026-12-24T15:45:43.722Z
 startTime: 2026-11-26T20:26:24.351Z
 generator: Upptime <https://github.com/upptime/upptime>
